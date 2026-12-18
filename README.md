@@ -34,7 +34,7 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
-
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -342,7 +342,7 @@ function showMessage(event) {
 </body>
 </html>
 
-
+```
 ## OUTPUT:
 <img width="417" height="801" alt="Screenshot 2026-12-18 101247" src="https://github.com/user-attachments/assets/d15bd1c1-5abc-4c37-beb2-741edb41eec7" />
 <img width="407" height="777" alt="Screenshot 2026-12-18 101253" src="https://github.com/user-attachments/assets/0b285efc-aa27-45b4-8d27-52354545ea3b" />
